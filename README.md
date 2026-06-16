@@ -23,8 +23,7 @@ A professional weather application built using React.js and OpenWeather API.
 - Vite
 
 ## Live Demo
-
-Add your Vercel link here.
+https://weather-applicationsss.netlify.app/
 
 ## Author
 
